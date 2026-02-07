@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>I Love You Baby</title>
+<style>
+body{
+background:pink;
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:'Comic Sans MS',cursive;
+overflow:hidden;
+}
+.box{
+text-align:center;
+font-size:42px;
+color:#c1006a;
+}
+.heart{
+position:absolute;
+animation:float 6s infinite;
+font-size:28px;
+}
+@keyframes float{
+0%{bottom:-10%;opacity:1;}
+100%{bottom:110%;opacity:0;}
+}
+</style>
+</head>
+<body>
+<div class="box">
+I love you baby 💖<br><br>
+💋💋 🐱💞🐱 💋💋
+</div>
+
+<div class="heart" style="left:10%;">💖</div>
+<div class="heart" style="left:30%;">💗</div>
+<div class="heart" style="left:50%;">💞</div>
+<div class="heart" style="left:70%;">💘</div>
+<div class="heart" style="left:90%;">💓</div>
+</body>
+</html>
